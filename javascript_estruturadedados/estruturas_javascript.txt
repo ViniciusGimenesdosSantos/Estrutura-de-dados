@@ -1,0 +1,12 @@
+//entrada e saída de dados no javascript
+//entrada: prompt("Qual é o valor?");
+//saída: alert("o valor é");
+
+//estruturas de controle do javascript
+//if - else - elself - switch - case
+
+//estruturas de repetição em javascript
+//for - while - do while - foreach
+
+//vetores e javascript
+//let nome_vetor = ['posicao 0', 'posicao 2', 'posicao 3'];

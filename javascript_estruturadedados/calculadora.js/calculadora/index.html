@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>Calculadora Básica</title>
+</head>
+<body>
+    <h1>Calculadora Básica</h1>
+    <form id="calc" action="#" method="post">
+        <label for="v1">Valor 1 :</label>
+        <input type="text" id="v1" placeholder="Digite o primeiro valor">
+        <label for="v2">Valor 2 :</label>
+        <input type="text" id="v2" placeholder="Digite o segundo valor">
+
+    </form>
+    <button id="somar" onclick="somar()">+</button>
+    <button id="subtrair" onclick="subtrair()">-</button>
+    <button id="multiplicar" onclick="multiplicar()">*</button>
+    <button id="dividir" onclick="dividir()">/</button>
+    <br>
+    <hr>
+    <p>Resultado:</p>
+    <p id="resultado"></p>
+    <script src="js/calculadora.js"></script>
+    
+</body>
+</html>
